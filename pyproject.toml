@@ -40,7 +40,7 @@ riskmap-api = "ai_risk_manager.api.server:app_entry"
 api = [
   "fastapi==0.138.1",
   "pydantic==2.13.4",
-  "uvicorn==0.49.0",
+  "uvicorn==0.52.0",
 ]
 dev = [
   "pytest==9.1.1",
@@ -51,7 +51,7 @@ dev = [
   "fastapi==0.138.1",
   "httpx==0.28.1",
   "pydantic==2.13.4",
-  "uvicorn==0.49.0",
+  "uvicorn==0.52.0",
 ]
 
 [tool.setuptools]
